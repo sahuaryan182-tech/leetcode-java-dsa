@@ -1,4 +1,4 @@
 # Write your MySQL query statement below
-SELECT MAX(salary) AS SecondHighestSalary
-FROM Employee 
-WHERE salary< (SELECT MAX(salary) FROM Employee);
+Select Max(salary) as SecondHighestSalary 
+From Employee 
+Where salary< (Select Max(salary) from Employee);
