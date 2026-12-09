@@ -672,4 +672,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0844-backspace-string-compare](https://github.com/sahuaryan182-tech/leetcode-java-dsa/tree/master/0844-backspace-string-compare) |
+## Database
+|  |
+| ------- |
+| [0176-second-highest-salary](https://github.com/sahuaryan182-tech/leetcode-java-dsa/tree/master/0176-second-highest-salary) |
 <!---LeetCode Topics End-->
