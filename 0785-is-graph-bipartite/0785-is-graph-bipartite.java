@@ -8,34 +8,26 @@ class Solution {
 
         for(int i = 0; i<v; i++){
             if(vis[i] == -1){
-                if(isColor(i, vis, graph) == false) return false;
+                if(isColorDFS(i, 0, vis, graph) == false){ 
+                    return false;
+                }
             } 
         }
         return true;
     }
-    private boolean isColor(int start, int[] vis, int[][] adj){
-        Queue<Integer> q = new LinkedList<>();
-        q.add(start);
-        vis[start] = 0; // 0 & 1 color & -1 not any color
+    private boolean isColorDFS(int node, int color, int[] vis, int[][] adj){
+       vis[node] = color;
 
-        while(!q.isEmpty()){
-            int node = q.poll();
-
-            for(int j : adj[node]){
-                
-
-                if(vis[j] == -1){
-                    vis[j] = 1 - vis[node];
-                    q.add(j);
-                }
-                else {
-                    if(vis[j] == vis[node]){
-                        return false;
-                    }
-                }
+       for( int adjnode : adj[node]){
+        if(vis[adjnode] == -1){
+            if(isColorDFS(adjnode, 1-color, vis, adj) == false) {
+                return false;
             }
-            
         }
-        return true;
+        else if(vis[adjnode] == vis[node]){
+            return false;
+        }
+       }
+       return true;
     }
 }
