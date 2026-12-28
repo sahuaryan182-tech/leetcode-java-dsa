@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/sahuaryan182-tech/leetcode-java-dsa/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/sahuaryan182-tech/leetcode-java-dsa/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/sahuaryan182-tech/leetcode-java-dsa/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1020-number-of-enclaves](https://github.com/sahuaryan182-tech/leetcode-java-dsa/tree/master/1020-number-of-enclaves) |
 | [1248-count-number-of-nice-subarrays](https://github.com/sahuaryan182-tech/leetcode-java-dsa/tree/master/1248-count-number-of-nice-subarrays) |
 | [1331-rank-transform-of-an-array](https://github.com/sahuaryan182-tech/leetcode-java-dsa/tree/master/1331-rank-transform-of-an-array) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/sahuaryan182-tech/leetcode-java-dsa/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -367,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0662-maximum-width-of-binary-tree](https://github.com/sahuaryan182-tech/leetcode-java-dsa/tree/master/0662-maximum-width-of-binary-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/sahuaryan182-tech/leetcode-java-dsa/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/sahuaryan182-tech/leetcode-java-dsa/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1020-number-of-enclaves](https://github.com/sahuaryan182-tech/leetcode-java-dsa/tree/master/1020-number-of-enclaves) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/sahuaryan182-tech/leetcode-java-dsa/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/sahuaryan182-tech/leetcode-java-dsa/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Matrix
@@ -379,6 +381,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/sahuaryan182-tech/leetcode-java-dsa/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/sahuaryan182-tech/leetcode-java-dsa/tree/master/0542-01-matrix) |
 | [0994-rotting-oranges](https://github.com/sahuaryan182-tech/leetcode-java-dsa/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/sahuaryan182-tech/leetcode-java-dsa/tree/master/1020-number-of-enclaves) |
 | [1765-map-of-highest-peak](https://github.com/sahuaryan182-tech/leetcode-java-dsa/tree/master/1765-map-of-highest-peak) |
 ## Algorithm X
 |  |
@@ -610,6 +613,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/sahuaryan182-tech/leetcode-java-dsa/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/sahuaryan182-tech/leetcode-java-dsa/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/sahuaryan182-tech/leetcode-java-dsa/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/sahuaryan182-tech/leetcode-java-dsa/tree/master/1020-number-of-enclaves) |
 | [1765-map-of-highest-peak](https://github.com/sahuaryan182-tech/leetcode-java-dsa/tree/master/1765-map-of-highest-peak) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/sahuaryan182-tech/leetcode-java-dsa/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## DP on Trees
@@ -708,6 +712,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/sahuaryan182-tech/leetcode-java-dsa/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/sahuaryan182-tech/leetcode-java-dsa/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/sahuaryan182-tech/leetcode-java-dsa/tree/master/0547-number-of-provinces) |
+| [1020-number-of-enclaves](https://github.com/sahuaryan182-tech/leetcode-java-dsa/tree/master/1020-number-of-enclaves) |
 ## Graph Theory
 |  |
 | ------- |
